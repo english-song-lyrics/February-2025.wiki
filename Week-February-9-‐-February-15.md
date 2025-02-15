@@ -7,12 +7,19 @@ Welcome to English Song Lyrics, your ultimate destination for accurate, up-to-da
 ✅ Easy Navigation – Search by artist, album, or trending songs.
 ✅ Lyric Meanings & Insights – Explore the meaning behind your favorite songs.
 
-🌟 Trending Songs – February 2025
-🎶 Discover the hottest English songs of the month and sing along! Check out our curated list of trending songs for February 2025:
+🌟 Trending Songs – Week ending February 15
+🎶 Discover the hottest English songs of the month and sing along! Check out our curated list of trending songs for the week:
 
-1️⃣ Song Name - Artist
-2️⃣ Song Name - Artist
-3️⃣ Song Name - Artist
+1️⃣ Die with a Smile - Lady Gaga & Bruno Mars
+2️⃣ 4x4 - Travis Scott
+3️⃣ DTMF - Bad Bunny
+4️⃣ I'm the Problem - Morgan Wallen
+5️⃣ Apt. - Rosé & Bruno Mars
+6️⃣ Baile Inolvidable - Bad Bunny
+7️⃣ Smile - Morgan Wallen
+8️⃣ Nuevayol - Bad Bunny
+9️⃣ Luther - Kendrick Lamar & SZA
+🔟 TV Off - Kendrick Lamar ft. Lefty Gunplay
 
 👉 [Visit English Song Lyrics Now](https://trendingenglishsonglyrics.blogspot.com/) for the full list!
 
